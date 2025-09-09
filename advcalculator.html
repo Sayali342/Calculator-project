@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .nav{
+            background-image: url("https://marketplace.canva.com/EAD2962NKnQ/2/0/1600w/canva-rainbow-gradient-pink-and-purple-virtual-background-_Tcjok-d9b4.jpg");
+             height: 900px;
+             width: 1600px;
+
+        }
+        .in{
+            height: 70px;
+            width: 370px;
+            font-size: larger;
+            border-style: hidden;
+            border-radius: 15px ;
+            padding-left: 30px;
+        }
+        .cont1{
+               
+               height: 300px;
+               width: 400px;
+               margin-left: 550px;
+               margin-top: 100px;
+               
+        }
+        .btn{
+             height: 390px;
+             background-color: beige;
+             margin-top: 10px;
+             border-radius: 15px;
+        }
+        .b1{
+            height: 55px;
+            width: 65px;
+            margin-top: 10px;
+            margin-left: 10px;
+        }
+        .b2{
+            height: 55px;
+            width: 55px;
+            margin-top: 10px;
+            margin-left: 100px;
+            
+        }
+        .b3{
+            height: 40px;
+            width: 85px; 
+            margin-left: 10px;
+            margin-top: 10px; 
+        }
+        .b6{
+            height: 55px;
+            width: 302px;
+            margin-left: 10px;
+            margin-top: -70px;
+        }
+        .e1{
+            height: 60px;
+            width: 180px;
+            background-color: indigo;    
+            border-style: hidden;
+            margin-top: 10px;
+            margin-left: 10px;
+            color: beige;
+            
+        }
+        .d1{
+            height:60px ; 
+            width: 90px;
+            margin-left: 6.7px;   
+            
+        }
+        .h{
+            color:midnightblue;
+            text-align: center;
+        }
+        .d2{
+            margin-top: 50px;
+            height:60px ; 
+            width: 90px;
+        }
+    </style>
+</head>
+<body class="nav">
+    <div class="cont">
+        <div class="cont1">
+            <h1 class="h">Calculator</h1>
+            <input type="text" id="inp" class="in" placeholder="Enter here..." readonly="">
+            <div class="btn">
+                
+                <button onclick="AT_add(1)" class="b1">1</button>
+                <button onclick="AT_add(2)" class="b1">2</button>
+                <button onclick="AT_add(3)" class="b1">3</button>
+                <button onclick="AT_add('+')" class="b1">+</button>
+                <button onclick="AT_add('-')" class="b1">-</button>
+                <button onclick="AT_add(4)" class="b1">4</button>
+                <button onclick="AT_add(5)" class="b1">5</button>
+                <button onclick="AT_add(6)" class="b1">6</button>
+                <button onclick="AT_add('/')" class="b1">/</button>
+                <button onclick="AT_add('*')" class="b1">*</button>
+                <button onclick="AT_add(7)" class="b1">7</button>
+                <button onclick="AT_add(8)" class="b1">8</button>
+                <button onclick="AT_add(9)" class="b1">9</button>
+                <button onclick="AT_add('(')" class="b1">(</button>
+                <button onclick="AT_add(')') " class="b1">)</button>
+                <button onclick="AT_add(0) " class="b6">0</button>
+                <button onclick="AT_add('%') " class="b1">%</button>
+                
+                <button onclick="AT_add('Math.sin(')" class="b3">sin</button>
+                <button onclick="AT_add('Math.cos(')" class="b3">cos</button>
+                <button onclick="AT_add('Math.tan(')" class="b3">tan</button>
+                <button onclick="AT_add('Math.sqrt(')" class="b3">sqrt</button>
+
+                <button onclick="equal()" class="e1">=</button>
+                <button onclick="del()" class="d1">delete</button>
+                <button onclick="cls()" class="d1">cancel</button>
+                <button onclick="sqt()" class="d2">sqrt</button>
+                <button onclick="sin()" class="d2">sin</button>
+
+            </div>
+        </div>
+        <script>
+            var val = document.getElementById("inp");
+/*attribute=readonly
+        function= at_add()
+        val.value
+        eval =predefined function
+        
+        */
+            function AT_add(v) {
+                val.value = val.value + v;
+            }
+
+            function cls() {
+                val.value = "";
+            }
+
+            function equal() {
+                
+                    val.value = eval(val.value);
+                
+            }
+
+            function del() {
+                val.value = val.value.substr(0, val.value.length - 1);
+            }
+            function sqt(){
+                val.value = Math.sqrt(val.value);
+
+            }
+            //1-12
+            function sin(){
+                val.value = Math.sin(val.value);
+            }
+             console.log(Math.sin(3.14/2));
+             console.log(Math.sqrt(3.14/2));
+             console.log(Math.pow(3.14/2,2));
+
+             var x="";
+             x="";
+             const y ="";
+
+             function myf(){
+                let z = "Mindscripts";
+             }
+             /*cookies
+              -type of data
+             */
+        </script>
+    </div>
+</body>
